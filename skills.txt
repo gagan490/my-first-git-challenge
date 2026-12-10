@@ -3,3 +3,4 @@ CSS
 Java
 GIt
 GitHub
+JavaScript
