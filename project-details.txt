@@ -1,3 +1,3 @@
 Project: My First Git Challenge
-Status: Completed
+Status: In progress
 Technology: Git and GitHub
